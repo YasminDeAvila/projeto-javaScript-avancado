@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=MedievalSharp&family=EB+Garamond:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    background-color: #1f1a4a;
+    font-family: 'EB Garamond', Georgia, serif;
+    color: #ece8ff;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    background-color: #6f63c0;
+}
+
+.logoTitulo {
+    flex: 1;
+    text-align: center;
+    font-family: 'UnifrakturCook', cursive;
+    font-size: 2rem;
+    color: #ffffff;
+    margin: 0;
+}
+
+.iconeLogo {
+    font-size: 1.4rem;
+    margin-left: 6px;
+}
+
+.botaoCabecalho {
+    width: 120px;
+    height: 34px;
+    background-color: #8f82d9;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    font-family: 'MedievalSharp', cursive;
+    cursor: pointer;
+}
+
+.conteudoPrincipal {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    background-color: #241e57;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.cartaoFormulario {
+    width: 100%;
+    max-width: 640px;
+    background-color: #2c2566;
+    border: 1px solid #9a8ef0;
+    border-radius: 18px;
+    padding: 32px 40px 40px;
+}
+
+.tituloCartao {
+    text-align: center;
+    font-family: 'UnifrakturCook', cursive;
+    color: #d6cfff;
+    font-size: 1.9rem;
+    margin-bottom: 28px;
+}
+
+.grupoCampo {
+    margin-bottom: 18px;
+}
+
+.rotuloCampo {
+    display: block;
+    font-family: 'MedievalSharp', cursive;
+    font-size: 0.95rem;
+    color: #ece8ff;
+    margin-bottom: 6px;
+}
+
+.campoTexto,
+.campoSelecao {
+    width: 100%;
+    height: 42px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fdf6e0;
+    color: #3a3260;
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.acoesFormulario {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.botao {
+    min-width: 150px;
+    height: 44px;
+    border-radius: 10px;
+    font-family: 'MedievalSharp', cursive;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.botaoPrimario {
+    border: none;
+    background-color: #8f82d9;
+    color: #ffffff;
+}
+
+.botaoContorno {
+    background-color: transparent;
+    border: 1px solid #9a8ef0;
+    color: #ece8ff;
+}
+
+[id^="erro"] {
+    color: red;
+    font-size: 0.85rem;
+    margin: 4px 0 0;
+}
+
+.campoInvalido {
+    border: 2px solid red;
+}
+
+.campoValido {
+    border: 2px solid green;
+}
+
+@media (max-width: 576px) {
+    .botaoCabecalho {
+        width: 80px;
+        font-size: 0.7rem;
+    }
+
+    .logoTitulo {
+        font-size: 1.4rem;
+    }
+
+    .cartaoFormulario {
+        padding: 24px 20px 30px;
+    }
+}

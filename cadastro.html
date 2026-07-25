@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wizards - Ingresse conosco</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js" type="text/javascript"></script>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <button type="button" class="botaoCabecalho" aria-label="Menu"></button>
+        <h1 class="logoTitulo">Wizards <span class="iconeLogo">&#127769;</span></h1>
+        <button type="button" class="botaoCabecalho" aria-label="Perfil"></button>
+    </header>
+
+    <main class="conteudoPrincipal">
+        <section class="cartaoFormulario">
+            <h2 class="tituloCartao">Ingresse conosco</h2>
+
+            <form id="form-cadastro" class="formulario" novalidate>
+                <div class="row">
+
+                    <div class="col-12 grupoCampo">
+                        <label for="nome" class="rotuloCampo">Nome</label>
+                        <input type="text" id="nome" name="nome" class="campoTexto"
+                            placeholder="Digite seu nome completo">
+                        <p id="erroNome"></p>
+                    </div>
+
+                    <div class="col-12 col-md-6 grupoCampo">
+                        <label for="email" class="rotuloCampo">E-mail</label>
+                        <input type="email" id="email" name="email" class="campoTexto"
+                            placeholder="seuemail@exemplo.com">
+                        <p id="erroEmail"></p>
+                    </div>
+
+                    <div class="col-12 col-md-6 grupoCampo">
+                        <label for="telefone" class="rotuloCampo">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" class="campoTexto"
+                            placeholder="(00) 00000-0000">
+                        <p id="erroTelefone"></p>
+                    </div>
+
+                    <div class="col-12 col-md-6 grupoCampo">
+                        <label for="cpf" class="rotuloCampo">CPF</label>
+                        <input type="text" id="cpf" name="cpf" class="campoTexto" placeholder="000.000.000-00">
+                        <p id="erroCpf"></p>
+                    </div>
+
+                    <div class="col-12 col-md-6 grupoCampo">
+                        <label for="dataNascimento" class="rotuloCampo">Data de nascimento</label>
+                        <input type="date" id="dataNascimento" name="dataNascimento" class="campoTexto"
+                            placeholder="dd/mm/aaaa">
+                        <p id="erroDataNascimento"></p>
+                    </div>
+
+                    <div class="col-12 col-md-4 grupoCampo">
+                        <label for="cep" class="rotuloCampo">CEP</label>
+                        <input type="text" id="cep" name="cep" class="campoTexto" placeholder="00000-000">
+                        <p id="erroCep"></p>
+                    </div>
+
+                    <div class="col-12 col-md-5 grupoCampo">
+                        <label for="endereco" class="rotuloCampo">Endereço</label>
+                        <input type="text" id="endereco" name="endereco" class="campoTexto"
+                            placeholder="Rua, avenida...">
+                        <p id="erroEndereco"></p>
+                    </div>
+
+                    <div class="col-12 col-md-3 grupoCampo">
+                        <label for="numero" class="rotuloCampo">Número</label>
+                        <input type="text" id="numero" name="numero" class="campoTexto" placeholder="Nº">
+                        <p id="erroNumero"></p>
+                    </div>
+
+                    <div class="col-12 col-md-6 grupoCampo">
+                        <label for="cidade" class="rotuloCampo">Cidade</label>
+                        <input type="text" id="cidade" name="cidade" class="campoTexto"
+                            placeholder="Digite sua cidade">
+                        <p id="erroCidade"></p>
+                    </div>
+
+                    <div class="col-12 col-md-6 grupoCampo">
+                        <label for="estado" class="rotuloCampo">Estado</label>
+                        <select id="estado" name="estado" class="campoSelecao">
+                            <option value="" selected disabled>Selecione seu estado</option>
+                            <option value="AC">Acre</option>
+                            <option value="AL">Alagoas</option>
+                            <option value="AP">Amapá</option>
+                            <option value="AM">Amazonas</option>
+                            <option value="BA">Bahia</option>
+                            <option value="CE">Ceará</option>
+                            <option value="DF">Distrito Federal</option>
+                            <option value="ES">Espírito Santo</option>
+                            <option value="GO">Goiás</option>
+                            <option value="MA">Maranhão</option>
+                            <option value="MT">Mato Grosso</option>
+                            <option value="MS">Mato Grosso do Sul</option>
+                            <option value="MG">Minas Gerais</option>
+                            <option value="PA">Pará</option>
+                            <option value="PB">Paraíba</option>
+                            <option value="PR">Paraná</option>
+                            <option value="PE">Pernambuco</option>
+                            <option value="PI">Piauí</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                            <option value="RN">Rio Grande do Norte</option>
+                            <option value="RS">Rio Grande do Sul</option>
+                            <option value="RO">Rondônia</option>
+                            <option value="RR">Roraima</option>
+                            <option value="SC">Santa Catarina</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="SE">Sergipe</option>
+                            <option value="TO">Tocantins</option>
+                        </select>
+                        <p id="erroEstado"></p>
+                    </div>
+
+                    <div class="col-12 grupoCampo">
+                        <label for="classeMago" class="rotuloCampo">Classe de mago</label>
+                        <select id="classeMago" name="classeMago" class="campoSelecao">
+                            <option value="" selected disabled>Selecione sua classe</option>
+                            <option value="feiticeiro">Feiticeiro</option>
+                            <option value="druida">Druida</option>
+                            <option value="necromante">Necromante</option>
+                            <option value="elementalista">Elementalista</option>
+                        </select>
+                        <p id="erroClasseMago"></p>
+                    </div>
+
+                    <div class="col-12 col-md-6 grupoCampo">
+                        <label for="senha" class="rotuloCampo">Senha</label>
+                        <input type="password" id="senha" name="senha" class="campoTexto"
+                            placeholder="Digite sua senha">
+                        <p id="erroSenha"></p>
+                    </div>
+
+                    <div class="col-12 col-md-6 grupoCampo">
+                        <label for="confirmarSenha" class="rotuloCampo">Confirmar senha</label>
+                        <input type="password" id="confirmarSenha" name="confirmarSenha" class="campoTexto"
+                            placeholder="Repita sua senha">
+                        <p id="erroConfirmarSenha"></p>
+                    </div>
+                </div>
+
+                <div class="acoesFormulario">
+                    <button type="button" class="botao botaoPrimario" onclick="validarCampos()">Enviar</button>
+                    <button type="reset" class="botao botaoContorno">Limpar</button>
+                </div>
+                <p id="mensagem"></p>
+            </form>
+        </section>
+    </main>
+
+    <script>
+        function validarNome() {
+            let nome = $("#nome").val().trim();
+            let letras = "abcdefghijklmnopqrstuvwxyzáàâãéèêíóôõúçñ ";
+            let valido = true;
+
+            for (let i = 0; i < nome.length; i++) {
+                let letra = nome.charAt(i).toLowerCase();
+                if (letras.indexOf(letra) == -1) {
+                    valido = false;
+                }
+            }
+
+            if (nome == "" || nome.length < 3 || nome.indexOf(" ") == -1 || valido == false) {
+                $("#erroNome").html("Informe nome e sobrenome, apenas letras");
+                $("#nome").removeClass("campoValido");
+                $("#nome").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroNome").html("");
+                $("#nome").removeClass("campoInvalido");
+                $("#nome").addClass("campoValido");
+                return true;
+            }
+        }
+
+        function validarEmail() {
+            let email = $("#email").val().trim();
+
+            if (email == "" || email.indexOf("@") == -1 || email.indexOf(" ") != -1) {
+                $("#erroEmail").html("Informe um e-mail válido, sem espaços");
+                $("#email").removeClass("campoValido");
+                $("#email").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroEmail").html("");
+                $("#email").removeClass("campoInvalido");
+                $("#email").addClass("campoValido");
+                return true;
+            }
+        }
+        function validarTelefone() {
+            let telefone = $("#telefone").val().trim();
+            let numeros = "0123456789";
+            let valido = true;
+
+            for (let i = 0; i < telefone.length; i++) {
+                if (numeros.indexOf(telefone.charAt(i)) == -1) {
+                    valido = false;
+                }
+            }
+
+            if (telefone == "" || telefone.length < 10 || telefone.length > 11 || valido == false) {
+                $("#erroTelefone").html("Informe apenas números, com DDD (10 ou 11 dígitos)");
+                $("#telefone").removeClass("campoValido");
+                $("#telefone").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroTelefone").html("");
+                $("#telefone").removeClass("campoInvalido");
+                $("#telefone").addClass("campoValido");
+                return true;
+            }
+        }
+
+        function validarCpf() {
+            let cpf = $("#cpf").val().trim();
+
+            if (cpf == "" || cpf.length != 14 || cpf.charAt(3) != "." || cpf.charAt(7) != "." || cpf.charAt(11) != "-") {
+                $("#erroCpf").html("Informe o CPF no formato 000.000.000-00");
+                $("#cpf").removeClass("campoValido");
+                $("#cpf").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroCpf").html("");
+                $("#cpf").removeClass("campoInvalido");
+                $("#cpf").addClass("campoValido");
+                return true;
+            }
+        }
+
+        function validarDataNascimento() {
+            let dataNascimento = $("#dataNascimento").val();
+
+            if (dataNascimento == "") {
+                $("#erroDataNascimento").html("Informe a data de nascimento");
+                $("#dataNascimento").removeClass("campoValido");
+                $("#dataNascimento").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroDataNascimento").html("");
+                $("#dataNascimento").removeClass("campoInvalido");
+                $("#dataNascimento").addClass("campoValido");
+                return true;
+            }
+        }
+
+        function validarCep() {
+            let cep = $("#cep").val().trim();
+            if (cep == "" || cep.length != 9 || cep.charAt(5) != "-") {
+                $("#erroCep").html("Informe o CEP no formato 00000-000");
+                $("#cep").removeClass("campoValido");
+                $("#cep").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroCep").html("");
+                $("#cep").removeClass("campoInvalido");
+                $("#cep").addClass("campoValido");
+                return true;
+            }
+        }
+        function validarEndereco() {
+            let endereco = $("#endereco").val().trim();
+
+            if (endereco == "" || endereco.length < 5) {
+                $("#erroEndereco").html("Informe o endereço completo (mínimo 5 caracteres)");
+                $("#endereco").removeClass("campoValido");
+                $("#endereco").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroEndereco").html("");
+                $("#endereco").removeClass("campoInvalido");
+                $("#endereco").addClass("campoValido");
+                return true;
+            }
+        }
+        function validarNumero() {
+            let numero = $("#numero").val().trim();
+
+            if (numero == "") {
+                $("#erroNumero").html("Informe o número");
+                $("#numero").removeClass("campoValido");
+                $("#numero").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroNumero").html("");
+                $("#numero").removeClass("campoInvalido");
+                $("#numero").addClass("campoValido");
+                return true;
+            }
+        }
+        function validarCidade() {
+            let cidade = $("#cidade").val().trim();
+            let letras = "abcdefghijklmnopqrstuvwxyzáàâãéèêíóôõúçñ ";
+            let valido = true;
+
+            for (let i = 0; i < cidade.length; i++) {
+                let letra = cidade.charAt(i).toLowerCase();
+                if (letras.indexOf(letra) == -1) {
+                    valido = false;
+                }
+            }
+            if (cidade == "" || cidade.length < 2 || valido == false) {
+                $("#erroCidade").html("Informe uma cidade válida, apenas letras");
+                $("#cidade").removeClass("campoValido");
+                $("#cidade").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroCidade").html("");
+                $("#cidade").removeClass("campoInvalido");
+                $("#cidade").addClass("campoValido");
+                return true;
+            }
+        }
+        function validarEstado() {
+            let estado = $("#estado").val();
+
+            if (estado == "" || estado == null) {
+                $("#erroEstado").html("Selecione um estado");
+                $("#estado").removeClass("campoValido");
+                $("#estado").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroEstado").html("");
+                $("#estado").removeClass("campoInvalido");
+                $("#estado").addClass("campoValido");
+                return true;
+            }
+        }
+        function validarClasseMago() {
+            let classeMago = $("#classeMago").val();
+
+            if (classeMago == "" || classeMago == null) {
+                $("#erroClasseMago").html("Selecione a classe de mago");
+                $("#classeMago").removeClass("campoValido");
+                $("#classeMago").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroClasseMago").html("");
+                $("#classeMago").removeClass("campoInvalido");
+                $("#classeMago").addClass("campoValido");
+                return true;
+            }
+        }
+        function validarSenha() {
+            let senha = $("#senha").val();
+
+            if (senha == "" || senha.length < 8) {
+                $("#erroSenha").html("A senha deve ter no mínimo 8 caracteres");
+                $("#senha").removeClass("campoValido");
+                $("#senha").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroSenha").html("");
+                $("#senha").removeClass("campoInvalido");
+                $("#senha").addClass("campoValido");
+                return true;
+            }
+        }
+        function validarConfirmarSenha() {
+            let confirmarSenha = $("#confirmarSenha").val();
+            let senha = $("#senha").val();
+
+            if (confirmarSenha == "" || confirmarSenha != senha) {
+                $("#erroConfirmarSenha").html("As senhas não coincidem");
+                $("#confirmarSenha").removeClass("campoValido");
+                $("#confirmarSenha").addClass("campoInvalido");
+                return false;
+            } else {
+                $("#erroConfirmarSenha").html("");
+                $("#confirmarSenha").removeClass("campoInvalido");
+                $("#confirmarSenha").addClass("campoValido");
+                return true;
+            }
+        }
+        function validarCampos() {
+            let nomeValido = validarNome();
+            let emailValido = validarEmail();
+            let telefoneValido = validarTelefone();
+            let cpfValido = validarCpf();
+            let dataNascimentoValida = validarDataNascimento();
+            let cepValido = validarCep();
+            let enderecoValido = validarEndereco();
+            let numeroValido = validarNumero();
+            let cidadeValida = validarCidade();
+            let estadoValido = validarEstado();
+            let classeMagoValida = validarClasseMago();
+            let senhaValida = validarSenha();
+            let confirmarSenhaValida = validarConfirmarSenha();
+
+            if (nomeValido && emailValido && telefoneValido && cpfValido && dataNascimentoValida && cepValido &&
+                enderecoValido && numeroValido && cidadeValida && estadoValido && classeMagoValida &&
+                senhaValida && confirmarSenhaValida) {
+                $("#mensagem").html("Cadastro realizado com<b> sucesso</b>");
+                $("#mensagem").css("color", "blue");
+                $("#nome").val("");
+                $("#email").val("");
+                $("#telefone").val("");
+                $("#cpf").val("");
+                $("#dataNascimento").val("");
+                $("#cep").val("");
+                $("#endereco").val("");
+                $("#numero").val("");
+                $("#cidade").val("");
+                $("#estado").val("");
+                $("#classeMago").val("");
+                $("#senha").val("");
+                $("#confirmarSenha").val("");
+                $(".campoTexto").removeClass("campoValido");
+                $(".campoSelecao").removeClass("campoValido");
+            } else {
+                $("#mensagem").html("Corrija os campos destacados antes de enviar");
+                $("#mensagem").css("color", "red");
+            }
+        }
+
+        $("#nome").on("blur", validarNome);
+        $("#email").on("blur", validarEmail);
+        $("#telefone").on("blur", validarTelefone);
+        $("#cpf").on("blur", validarCpf);
+        $("#dataNascimento").on("blur", validarDataNascimento);
+        $("#cep").on("blur", validarCep);
+        $("#endereco").on("blur", validarEndereco);
+        $("#numero").on("blur", validarNumero);
+        $("#cidade").on("blur", validarCidade);
+        $("#estado").on("blur", validarEstado);
+        $("#classeMago").on("blur", validarClasseMago);
+        $("#senha").on("blur", validarSenha);
+        $("#confirmarSenha").on("blur", validarConfirmarSenha);
+
+    </script>
+
+</body>
+
+</html>
